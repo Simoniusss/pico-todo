@@ -1,0 +1,10 @@
+[package]
+name = "pico-todo"
+version = "0.1.0"
+edition = "2021"
+description = "A tiny to-do list for your terminal"
+license = "MIT"
+
+[profile.release]
+lto = true
+strip = true
